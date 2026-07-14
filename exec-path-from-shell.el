@@ -124,7 +124,7 @@ See documentation for `exec-path-from-shell-shell-name'."
         (list "-d")
       (if (string-match-p "fish" shell)
           (list "-l")
-        (list "-l" "-i"))))
+        (list "-l"))))
   "Additional arguments to pass to the shell.
 
 The default value denotes an interactive login shell."
